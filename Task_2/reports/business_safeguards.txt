@@ -1,0 +1,7 @@
+Safeguards:
+
+1. Validate all model outputs against typed schemas and business rules.
+2. Use retrieval from approved, current sources and cite retrieved evidence.
+3. Escalate low-confidence, sensitive, financial or safety-critical cases to humans.
+4. Apply input validation, prompt-injection defenses and access controls.
+5. Log prompts, model/version, token usage and outcomes; monitor quality and drift.

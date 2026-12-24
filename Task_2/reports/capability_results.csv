@@ -1,0 +1,61 @@
+test,prompt,result,rating,prompt_tokens,completion_tokens
+Summarisation,"Summarise in two bullets: Our help desk handles billing questions, password resets, account access and network outages. Urgent security issues go to a human agent.","Here is a summary in two bullets:
+
+• Our help desk handles routine issues such as billing questions, password resets, account access, and network outages.
+• Urgent security issues are escalated to a human agent for immediate attention.",4,57,47
+Classification,"Classify this ticket as Billing, Technical or Account. Return only the category. Ticket: I was charged twice for the same invoice.",Billing,5,50,2
+Extraction,"Extract name, email and issue as JSON. Text: Ajay Kumar (ajay@example.com) cannot reset his password.","Here is the extracted information in JSON format:
+
+```
+{
+  ""name"": ""Ajay Kumar"",
+  ""email"": ""ajay@example.com"",
+  ""issue"": ""cannot reset his password""
+}
+```",5,48,44
+Translation,Translate into Hindi: Your support request has been received and our team will respond soon.,आपकी सहायता की मांग प्राप्त हो गई है और हमारी टीम जल्द ही जवाब देगी।,5,40,36
+Code generation,Write a Python function that returns the factorial of a non-negative integer and rejects negative input.,"**Factorial Function**
+=======================
+
+The following Python function calculates the factorial of a non-negative integer. It raises a `ValueError` if the input is negative.
+
+```python
+def factorial(n: int) -> int:
+    """"""
+    Calculate the factorial of a non-negative integer.
+
+    Args:
+        n (int): The input number.
+
+    Returns:
+        int: The factorial of n.
+
+    Raises:
+        ValueError: If n is negative.
+    """"""
+    if n < 0:
+        raise ValueError(""Input must be a non-negative integer."")
+    elif n == 0 or n == 1:
+        return 1
+    else:
+        result = 1
+        for i in range(2, n + 1):
+            result *= i
+        return result
+```
+
+**Example Use Cases**
+---------------------
+
+```python
+print(factorial(5))  # Output: 120
+print(factorial(0))  # Output: 1
+print(factorial(1))  # Output: 1
+
+try:
+    print(factorial(-1))
+except ValueError as e:
+    print(e)  # Output: Input must be a non-negative integer.
+```
+
+This function uses a simple iterative approach to calculate the factorial. It first checks if the input is negative and raises a `ValueError` if so. If the input is 0 or 1, it returns 1, as the factorial of these numbers is defined to be 1. Otherwise, it calculates the factorial using a loop.",5,41,313

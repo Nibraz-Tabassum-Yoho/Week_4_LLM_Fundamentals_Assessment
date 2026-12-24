@@ -1,0 +1,10 @@
+.vscode
+.env
+.env.example
+venv/
+__pycache__/
+.env
+*.pyc
+.pytest_cache/
+*.safetensors
+*.bin
