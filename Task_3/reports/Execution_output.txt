@@ -1,0 +1,71 @@
+=================================================================
+TASK 3 - TRANSFORMER CONCEPTS IN CODE
+=================================================================
+
+========== SINGLE-HEAD ATTENTION ==========
+
+Attention Weights (4x4):
+[[0.4129 0.0436 0.3344 0.2092]
+ [0.2406 0.1305 0.3316 0.2973]
+ [0.4405 0.1304 0.3256 0.1035]
+ [0.2847 0.341  0.2813 0.093 ]]
+
+Row Sums:
+[1. 1. 1. 1.]
+
+========== MULTI-HEAD ATTENTION ==========
+
+Head 1 Attention:
+[[1.030e-02 9.712e-01 1.110e-02 7.300e-03]
+ [2.000e-03 9.915e-01 1.600e-03 4.800e-03]
+ [9.955e-01 1.200e-03 3.300e-03 0.000e+00]
+ [9.514e-01 4.850e-02 1.000e-04 0.000e+00]]
+
+Head 2 Attention:
+[[0.000e+00 1.372e-01 9.000e-04 8.619e-01]
+ [9.741e-01 4.900e-03 1.880e-02 2.200e-03]
+ [3.000e-04 1.311e-01 1.768e-01 6.919e-01]
+ [1.000e+00 0.000e+00 0.000e+00 0.000e+00]]
+
+Multi-Head Output Shape:
+(4, 8)
+
+Head Row Sums:
+Head 1: [1. 1. 1. 1.]
+Head 2: [1. 1. 1. 1.]
+
+========== POSITIONAL ENCODING ==========
+
+Positional Encoding Matrix (10x8):
+[[ 0.      1.      0.      1.      0.      1.      0.      1.    ]
+ [ 0.8415  0.5403  0.0998  0.995   0.01    1.      0.001   1.    ]
+ [ 0.9093 -0.4161  0.1987  0.9801  0.02    0.9998  0.002   1.    ]
+ [ 0.1411 -0.99    0.2955  0.9553  0.03    0.9996  0.003   1.    ]
+ [-0.7568 -0.6536  0.3894  0.9211  0.04    0.9992  0.004   1.    ]
+ [-0.9589  0.2837  0.4794  0.8776  0.05    0.9988  0.005   1.    ]
+ [-0.2794  0.9602  0.5646  0.8253  0.06    0.9982  0.006   1.    ]
+ [ 0.657   0.7539  0.6442  0.7648  0.0699  0.9976  0.007   1.    ]
+ [ 0.9894 -0.1455  0.7174  0.6967  0.0799  0.9968  0.008   1.    ]
+ [ 0.4121 -0.9111  0.7833  0.6216  0.0899  0.996   0.009   1.    ]]
+
+========== HUGGING FACE MODELS ==========
+
+Loading BERT model...
+
+BERT Fill-Mask Result:
+Word: paris, Score: 0.4168, Sentence: the capital of france is paris.
+Word: lille, Score: 0.0714, Sentence: the capital of france is lille.
+Word: lyon, Score: 0.0634, Sentence: the capital of france is lyon.
+Word: marseille, Score: 0.0444, Sentence: the capital of france is marseille.
+Word: tours, Score: 0.0303, Sentence: the capital of france is tours.
+
+Loading GPT-2 model...
+
+GPT-2 Text Generation Result:
+Artificial intelligence can be used to solve problems that are difficult to solve.
+
+The problem is that artificial intelligence is not a new concept. It has been around for a long time. The
+
+=================================================================
+ALL TASK 3 OUTPUTS COMPLETED
+=================================================================

@@ -1,0 +1,28 @@
+========== BERT FILL-MASK ==========
+
+Word: paris
+Score: 0.4168
+Sentence: the capital of france is paris.
+
+Word: lille
+Score: 0.0714
+Sentence: the capital of france is lille.
+
+Word: lyon
+Score: 0.0634
+Sentence: the capital of france is lyon.
+
+Word: marseille
+Score: 0.0444
+Sentence: the capital of france is marseille.
+
+Word: tours
+Score: 0.0303
+Sentence: the capital of france is tours.
+
+
+========== GPT-2 TEXT GENERATION ==========
+
+Artificial intelligence can be used to solve problems that are difficult to solve.
+
+The problem is that artificial intelligence is not a new concept. It has been around for a long time. The
