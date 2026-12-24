@@ -1,0 +1,11 @@
+{
+  "chats_per_day": 1000,
+  "days": 30,
+  "monthly_input_tokens": 45000000,
+  "monthly_output_tokens": 12000000,
+  "illustrative_prices_usd_per_1m": {
+    "input": 0.4,
+    "output": 1.6
+  },
+  "estimated_monthly_cost_usd": 37.2
+}

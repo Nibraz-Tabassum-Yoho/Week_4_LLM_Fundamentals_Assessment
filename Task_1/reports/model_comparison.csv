@@ -1,0 +1,5 @@
+Family,Owner,Weights,Context window,Strengths,Source
+GPT,OpenAI,Closed/proprietary,Varies by model; e.g. GPT-4.1: about 1.05M,"Instruction following, coding, tool use, multimodal capabilities",https://developers.openai.com/api/docs/models/gpt-4.1
+Claude,Anthropic,Closed/proprietary,"Varies; many current API models 200K, selected models 1M","Long-document analysis, writing, coding and careful instruction following",https://platform.claude.com/docs/en/build-with-claude/context-windows
+Llama,Meta,Open-weight (license conditions apply),Varies by release; Llama 4 Scout advertises up to 10M,"Self-hosting, customization, research and multimodal use",https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+Gemini,Google,Closed/proprietary,Varies by model; check the selected model's current specification,"Multimodal input, long-context workflows and Google ecosystem integration",https://ai.google.dev/gemini-api/docs/models

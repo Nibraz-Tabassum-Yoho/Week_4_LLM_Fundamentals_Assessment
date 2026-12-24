@@ -1,0 +1,6 @@
+text_type,words,tokens,words_per_token,fits_8k,fits_128k
+sentence,9,10,0.9,True,True
+paragraph,32,37,0.865,True,True
+page,936,1099,0.852,True,True
+json,16,46,0.348,True,True
+hindi,11,69,0.159,True,True

@@ -1,0 +1,18 @@
+<----- Customer-Support Bot: -----> 
+
+GPT-6.2 Sol
+
+-I would select GPT-6.2 Sol for a customer-support bot because it provides
+ strong reasoning, natural language understanding and tool-calling
+ capabilities. 
+-It can answer customer questions, retrieve information from business systems 
+ and support automated workflows.
+
+<----- Private On-Premise Document Tool: ----->
+
+Llama 4 Scout
+
+-I would select Llama 4 Scout because Meta provides downloadable model weights. 
+-It can be deployed on suitable private infrastructure, allowing an organisation to 
+ maintain greater control over its document-processing environment and data flow.
+-The deployment requires appropriate GPU resources and compliance with Meta's model licence.
