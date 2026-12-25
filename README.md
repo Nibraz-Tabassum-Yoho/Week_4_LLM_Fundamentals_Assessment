@@ -1,7 +1,5 @@
 # Week 4 - LLM Fundamentals Assessment
 
-A reproducible Python project covering the four tasks in the Week 4 assessment. LLM experiments use **local Ollama**; no OpenAI API key is required.
-
 ## Requirements
 - Python 3.10+
 - Ollama installed and running
@@ -15,21 +13,19 @@ pip install -r requirements.txt
 Copy-Item .env.example .env
 ollama pull llama3.1
 ```
-Ensure Ollama is running before executing Tasks 2 and 4.
 
 ## Run each task from the repository root
-```powershell
-python -m src.task1.models_tokens_cost
-python -m src.task2.capabilities_limitations
-python -m src.task3.transformer_concepts
-python -m src.task4.prompt_engineering_toolkit
-pytest -q
-```
+
+Task 1
+Task 2
+Task 3
+Task 4
+
 
 Task 2 asks for manual ratings (1-5). Task 3 downloads `bert-base-uncased` and `gpt2` from Hugging Face the first time; allow time and disk space. Tasks 2 and 4 make multiple local model calls, so runtime depends on hardware and model size.
 
 ## Outputs
-Generated CSV, JSON, TXT and PNG files are saved under `reports/task1` through `reports/task4`. Generated reports are reproducible experiment outputs; review them before submission. Do not invent or manually inflate accuracy scores. Ollama results vary by model version and hardware.
+Generated CSV, JSON, TXT and PNG files are saved under `Task_1/reports` through `Task_4/reports`. Generated reports are reproducible experiment outputs; review them before submission. Do not invent or manually inflate accuracy scores. Ollama results vary by model version and hardware.
 
 ## Task coverage
 - Task 1: GPT/Claude/Llama/Gemini comparison, tiktoken counts for sentence/paragraph/page/JSON/Hindi, words-per-token, 8K/128K fit, and monthly hosted-API estimate.
@@ -50,7 +46,6 @@ Generated CSV, JSON, TXT and PNG files are saved under `reports/task1` through `
 - Anthropic context windows: https://platform.claude.com/docs/en/build-with-claude/context-windows
 - Meta Llama 4: https://ai.meta.com/blog/llama-4-multimodal-intelligence/
 - Google Gemini models: https://ai.google.dev/gemini-api/docs/models
-- Ollama Python library: https://github.com/ollama/ollama-python
 
-## GitHub hygiene
+## GitHub
 Never commit `.env`, keys, local virtual environments, downloaded model weights or private data. Commit source code, prompt templates, README and reviewed reports only.
