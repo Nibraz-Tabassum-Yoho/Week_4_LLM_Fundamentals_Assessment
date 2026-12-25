@@ -1,0 +1,4 @@
+top_p,response,duration
+0.3,Billing,0.78
+0.7,Billing,0.68
+1.0,Billing,0.61

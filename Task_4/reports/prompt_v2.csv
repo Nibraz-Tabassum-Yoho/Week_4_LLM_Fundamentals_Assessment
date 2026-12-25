@@ -1,0 +1,61 @@
+ticket_id,actual_category,ticket,model_response,duration
+1,Billing,I was charged twice for my monthly subscription.,"{
+  ""category"": ""Billing"",
+  ""priority"": ""High""
+}",19.17
+2,Billing,My invoice contains an incorrect amount.,"{
+  ""category"": ""Billing"",
+  ""priority"": ""High""
+}",7.71
+3,Billing,I want to request a refund for my last payment.,"{
+  ""category"": ""Billing"",
+  ""priority"": ""High""
+}",7.8
+4,Billing,My payment failed but money was deducted.,"{
+  ""category"": ""Billing"",
+  ""priority"": ""High""
+}",8.23
+5,Billing,How can I update my billing information?,"{
+  ""category"": ""Billing"",
+  ""priority"": ""High""
+}",8.28
+6,Technical,The application crashes whenever I try to log in.,"{
+  ""category"": ""Technical"",
+  ""priority"": ""High""
+}",8.48
+7,Technical,The website is loading very slowly.,"{
+  ""category"": ""Technical"",
+  ""priority"": ""High""
+}",8.05
+8,Technical,I cannot upload my documents to the platform.,"{
+  ""category"": ""Technical"",
+  ""priority"": ""High""
+}",8.53
+9,Technical,The application shows an unexpected server error.,"{
+  ""category"": ""Technical"",
+  ""priority"": ""High""
+}",8.87
+10,Technical,I am unable to reset my password due to an error.,"{
+  ""category"": ""Technical"",
+  ""priority"": ""High""
+}",8.64
+11,Account,I want to change the email address linked to my account.,"{
+  ""category"": ""Account"",
+  ""priority"": ""Medium""
+}",8.93
+12,Account,Please help me deactivate my account.,"{
+  ""category"": ""Account"",
+  ""priority"": ""High""
+}",8.36
+13,Account,I cannot access my profile settings.,"{
+  ""category"": ""Account"",
+  ""priority"": ""High""
+}",7.95
+14,Account,How can I update my personal information?,"{
+  ""category"": ""Account"",
+  ""priority"": ""Low""
+}",8.01
+15,Account,I want to delete my existing account.,"{
+  ""category"": ""Account"",
+  ""priority"": ""High""
+}",8.61

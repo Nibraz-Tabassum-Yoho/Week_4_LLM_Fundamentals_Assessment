@@ -1,0 +1,91 @@
+ticket_id,actual_category,ticket,model_response,duration
+1,Billing,I was charged twice for my monthly subscription.,"Based on the ticket description, I would classify it as:
+
+**Category:** Billing/Charges
+**Priority:** High
+
+The customer is reporting a financial issue (being charged twice) which requires immediate attention to resolve the issue and prevent further inconvenience.",26.04
+2,Billing,My invoice contains an incorrect amount.,"Based on the ticket description, I would classify it as:
+
+**Category:** Billing/Invoicing
+**Priority:** Medium
+
+The customer is reporting an issue with their invoice, which suggests a problem with the billing process. The priority is medium because it's a factual error that needs to be corrected, but it's not an urgent issue that requires immediate attention (e.g. a payment issue or a service outage).",21.67
+3,Billing,I want to request a refund for my last payment.,"Based on the ticket, I would classify it as:
+
+**Category:** Billing/Refund
+**Priority:** Medium
+
+The customer is requesting a refund, which indicates a need for assistance with their payment. However, without further context, it's difficult to determine if the issue is urgent or not. Therefore, I would classify the priority as Medium, indicating that the customer needs help but it's not an emergency.",27.08
+4,Billing,My payment failed but money was deducted.,"Based on the ticket description, I would classify it as:
+
+**Category:** Payment/Order Issue
+**Priority:** High
+
+The customer is experiencing a payment failure, which is a critical issue that requires immediate attention to resolve the problem and prevent further inconvenience.",18.49
+5,Billing,How can I update my billing information?,"Based on the ticket, I would classify it as:
+
+**Category:** Account/Billing
+**Priority:** Low/Medium
+
+The customer is asking a straightforward question about updating their billing information, which suggests a low to medium priority issue. They are not reporting a problem or issue, but rather seeking assistance with a routine task.",22.69
+6,Technical,The application crashes whenever I try to log in.,"Based on the ticket description, I would classify it as:
+
+**Category:** Technical Issue
+**Priority:** High
+
+The customer is experiencing a critical issue with the application, which is preventing them from accessing it. This requires immediate attention to resolve the problem and restore functionality.",21.22
+7,Technical,The website is loading very slowly.,"Based on the ticket description, I would classify it as:
+
+**Category:** Technical Issue
+**Priority:** Medium
+
+The customer is experiencing a specific problem with the website's performance, which indicates a technical issue. The priority is medium because it's a functional problem that's affecting the customer's experience, but it's not an emergency or critical issue that requires immediate attention.",24.15
+8,Technical,I cannot upload my documents to the platform.,"Based on the ticket description, I would classify it as:
+
+**Category:** Technical Issue
+**Priority:** Medium
+
+The customer is experiencing a specific problem (uploading documents) which suggests a technical issue, rather than a billing or account-related problem. The priority is medium because it's a functional issue that's preventing the customer from using the platform, but it's not an emergency or critical issue that requires immediate attention.",26.47
+9,Technical,The application shows an unexpected server error.,"Based on the ticket description, I would classify it as:
+
+**Category:** Technical Issue
+**Priority:** Medium
+
+The customer is reporting an unexpected server error, which suggests a technical issue with the application. The priority is medium because the customer is experiencing an error, but it's not clear if it's a critical issue that's preventing them from using the application.",21.92
+10,Technical,I am unable to reset my password due to an error.,"Based on the ticket description, I would classify it as:
+
+**Category:** Account/Password Issues
+**Priority:** Medium
+
+The customer is experiencing a specific issue with resetting their password, which indicates a technical problem that requires assistance. However, it's not an urgent issue that requires immediate attention, hence the medium priority.",20.75
+11,Account,I want to change the email address linked to my account.,"Based on the ticket, I would classify it as:
+
+**Category:** Account Management
+**Priority:** Low/Medium
+
+The customer is requesting a change to their account settings, which is a routine and common request. It's not an urgent issue, so I wouldn't classify it as High priority. However, it's still a legitimate request that needs to be addressed, so Low/Medium priority seems fitting.",24.17
+12,Account,Please help me deactivate my account.,"Based on the ticket, I would classify it as:
+
+**Category:** Account Management
+**Priority:** Low/Medium
+
+The customer is requesting to deactivate their account, which is a relatively straightforward request that doesn't indicate any urgent or critical issue. Therefore, I would classify it as a low to medium priority ticket.",17.98
+13,Account,I cannot access my profile settings.,"Based on the ticket description, I would classify it as:
+
+**Category:** Account/Profile Settings
+**Priority:** Medium
+
+The customer is experiencing an issue with accessing their profile settings, which suggests a functional problem that is preventing them from completing a specific task. The priority is medium because it's a specific issue that requires attention, but it's not an emergency or a critical issue that would require immediate resolution.",22.81
+14,Account,How can I update my personal information?,"Based on the ticket, I would classify it as:
+
+**Category:** Account/Profile Management
+**Priority:** Low/Medium
+
+The customer is requesting to update their personal information, which is a routine and common request. It's likely that the customer support team has a clear process for updating personal information, so the priority is not urgent.",20.17
+15,Account,I want to delete my existing account.,"Based on the ticket, I would classify it as:
+
+**Category:** Account Management
+**Priority:** Medium
+
+The customer is requesting to delete their existing account, which is a specific request related to their account. It's not an urgent issue, but rather a request for a change to their account status. Therefore, I would classify it as Medium priority.",20.83

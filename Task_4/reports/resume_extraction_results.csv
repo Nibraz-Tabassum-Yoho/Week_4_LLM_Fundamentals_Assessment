@@ -1,0 +1,6 @@
+resume_id,status,extracted_data,error,duration,prompt_tokens,response_tokens
+1,Valid,"{""name"": ""Asha Kumar"", ""email"": ""asha@example.com"", ""years_experience"": 3, ""skills"": [""Python"", ""SQL"", ""Machine Learning""]}",,32.34,115,76
+2,Valid,"{""name"": ""Rahul Sharma"", ""email"": ""rahul@example.com"", ""years_experience"": 5, ""skills"": [""Java"", ""Spring Boot"", ""REST APIs""]}",,34.0,116,93
+3,Valid,"{""name"": ""Priya Rao"", ""email"": ""priya@example.com"", ""years_experience"": 2, ""skills"": [""HTML"", ""CSS"", ""JavaScript""]}",,31.21,114,82
+4,Valid,"{""name"": ""Imran Khan"", ""email"": ""imran@example.com"", ""years_experience"": 7, ""skills"": [""Python"", ""Django"", ""PostgreSQL"", ""Docker""]}",,33.35,116,82
+5,Valid,"{""name"": ""Neha Patel"", ""email"": ""neha@example.com"", ""years_experience"": 1, ""skills"": [""Excel"", ""Power BI"", ""Data Analysis""]}",,33.53,116,85

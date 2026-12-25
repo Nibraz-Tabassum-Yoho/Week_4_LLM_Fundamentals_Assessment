@@ -1,0 +1,5 @@
+Classify this customer support ticket.
+
+Ticket: {ticket}
+
+Return the category and priority.

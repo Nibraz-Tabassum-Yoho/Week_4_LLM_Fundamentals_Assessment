@@ -1,0 +1,22 @@
+[
+  {
+    "id": "R1",
+    "text": "Anita Rao is a Python developer with 4 years of experience in Python, Django, SQL and REST APIs."
+  },
+  {
+    "id": "R2",
+    "text": "Vikram Shah has 2 years of experience in data analysis using Excel, SQL and Power BI."
+  },
+  {
+    "id": "R3",
+    "text": "Meera Iyer is a cloud engineer with 6 years of experience in AWS, Docker, Kubernetes and Terraform."
+  },
+  {
+    "id": "R4",
+    "text": "Arjun Das is a fresher skilled in Java, HTML and CSS; no professional experience."
+  },
+  {
+    "id": "R5",
+    "text": "Fatima Khan has 8 years of experience in machine learning, Python, PyTorch and NLP."
+  }
+]

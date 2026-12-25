@@ -1,0 +1,4 @@
+Prompt Version,Accuracy (%)
+Version 1 - Basic,86.67
+Version 2 - Structured,100.0
+Version 3 - Role-based,93.33
