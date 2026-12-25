@@ -1,5 +1,5 @@
 Experiment,Response,Time_seconds
-Without explanation,Billing,3.7
-With explanation,"**Category: Billing**
+Without Think step by step,Billing,6.28
+With Think step by step,"**Category: Billing**
 
-The evidence from the ticket that supports this classification is the mention of being ""charged twice"" for the monthly subscription, which indicates an issue with the billing process. This suggests that the customer is disputing an error in their payment or invoicing, which falls under the billing category.",23.62
+The evidence from the ticket that supports this classification is the mention of being ""charged twice"" for the monthly subscription, which indicates an issue with the billing process. This suggests that the customer is disputing an error in their payment or invoicing, which falls under the billing category.",24.51
