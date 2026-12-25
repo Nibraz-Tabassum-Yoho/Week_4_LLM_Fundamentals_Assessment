@@ -1,8 +1,0 @@
-Metric,Value
-Model,llama3.1
-Total_Tickets,15
-Prompt_V1_Accuracy,86.67
-Prompt_V2_Accuracy,100.0
-Prompt_V3_Accuracy,93.33
-Valid_Resumes,5
-Invalid_Resumes,0
