@@ -65,7 +65,3 @@ GPT-2 Text Generation Result:
 Artificial intelligence can be used to solve problems that are difficult to solve.
 
 The problem is that artificial intelligence is not a new concept. It has been around for a long time. The
-
-=================================================================
-ALL TASK 3 OUTPUTS COMPLETED
-=================================================================
