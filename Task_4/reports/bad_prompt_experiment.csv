@@ -11,10 +11,10 @@ Bad prompt 1,Classify this: I was charged twice for my monthly subscription.,"Us
 Explanation:
 
 * Category: ""Billing"" because the issue is related to the payment or financial aspect of the subscription.
-* Priority: ""High"" because being charged twice for a subscription is a critical issue that needs to be resolved quickly to avoid any further financial consequences.",28.16
+* Priority: ""High"" because being charged twice for a subscription is a critical issue that needs to be resolved quickly to avoid any further financial consequences.",26.97
 Bad prompt 2,Tell me about this ticket and maybe label it: The application crashes whenever I try to log in.,"Return exactly one category (Billing, Technical, Account) and priority (Low, Medium, High). Do not add commentary.","**Category:** Technical
-**Priority:** High",8.82
+**Priority:** High",8.08
 Bad prompt 3,What do you think? I want to change the email address linked to my account.,"You are a support classifier. Use the ticket text only. Output valid JSON: {""category"": ""string"", ""priority"": ""string""}.","{
   ""category"": ""Account Management"",
   ""priority"": ""Low""
-}",10.28
+}",10.55
