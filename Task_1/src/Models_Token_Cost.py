@@ -70,6 +70,7 @@ def main():
         "monthly_output_tokens": monthly_output,
         "illustrative_prices_usd_per_1m": {"input": 0.40, "output": 1.60},
         "estimated_monthly_cost_usd": round(monthly_cost, 2),
+        "estimated_monthly_cost_inr": monthly_cost*92.86,
     }
 
     (OUT / "cost_calculation.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
