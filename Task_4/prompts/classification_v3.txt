@@ -1,4 +1,3 @@
-
 ROLE:
 You are a professional customer support ticket classifier.
 

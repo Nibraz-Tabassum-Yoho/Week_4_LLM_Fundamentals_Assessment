@@ -1,4 +1,3 @@
-
 Classify the following customer support ticket.
 
 Identify its category and priority.
