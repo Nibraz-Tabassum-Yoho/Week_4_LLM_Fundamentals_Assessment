@@ -1,0 +1,13 @@
+1. Encoder-only models such as BERT read the entire input sequence bidirectionally and understand
+   the context of words.
+
+2. Encoder-only models are suitable for classification, sentiment analysis and named entity recognition.
+
+3. Decoder-only models such as GPT predict the next token using previously generated tokens.
+
+4. Decoder-only models are suitable for text generation, conversational AI and code generation.
+
+5. RNNs process sequential data one step at a time, making long-range dependencies difficult to learn.
+
+6. Transformers use self-attention and parallel processing to capture long-range relationships
+   more efficiently during training.

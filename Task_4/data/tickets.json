@@ -1,92 +1,92 @@
 [
-  {
-    "id": "T01",
-    "ticket": "My card was charged twice for invoice 104.",
-    "category": "Billing",
-    "priority": "High"
-  },
-  {
-    "id": "T02",
-    "ticket": "Please explain the extra fee on my monthly bill.",
-    "category": "Billing",
-    "priority": "Medium"
-  },
-  {
-    "id": "T03",
-    "ticket": "I need a copy of last month's invoice.",
-    "category": "Billing",
-    "priority": "Low"
-  },
-  {
-    "id": "T04",
-    "ticket": "My refund has not arrived after ten business days.",
-    "category": "Billing",
-    "priority": "High"
-  },
-  {
-    "id": "T05",
-    "ticket": "The subscription renewal amount looks incorrect.",
-    "category": "Billing",
-    "priority": "Medium"
-  },
-  {
-    "id": "T06",
-    "ticket": "The mobile app crashes whenever I open settings.",
-    "category": "Technical",
-    "priority": "High"
-  },
-  {
-    "id": "T07",
-    "ticket": "The website returns error 503 during checkout.",
-    "category": "Technical",
-    "priority": "High"
-  },
-  {
-    "id": "T08",
-    "ticket": "How can I change the language in the dashboard?",
-    "category": "Technical",
-    "priority": "Low"
-  },
-  {
-    "id": "T09",
-    "ticket": "File upload gets stuck at 80 percent.",
-    "category": "Technical",
-    "priority": "Medium"
-  },
-  {
-    "id": "T10",
-    "ticket": "The report export button is not responding.",
-    "category": "Technical",
-    "priority": "Medium"
-  },
-  {
-    "id": "T11",
-    "ticket": "I forgot my password and cannot sign in.",
-    "category": "Account",
-    "priority": "High"
-  },
-  {
-    "id": "T12",
-    "ticket": "Please update the email address on my profile.",
-    "category": "Account",
-    "priority": "Medium"
-  },
-  {
-    "id": "T13",
-    "ticket": "I want to close my account permanently.",
-    "category": "Account",
-    "priority": "Medium"
-  },
-  {
-    "id": "T14",
-    "ticket": "My account is locked after several login attempts.",
-    "category": "Account",
-    "priority": "High"
-  },
-  {
-    "id": "T15",
-    "ticket": "How do I enable two-factor authentication?",
-    "category": "Account",
-    "priority": "Low"
-  }
+    {
+        "id": 1,
+        "ticket": "I was charged twice for my monthly subscription.",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 2,
+        "ticket": "I need a copy of my previous invoice.",
+        "category": "Billing",
+        "priority": "Low"
+    },
+    {
+        "id": 3,
+        "ticket": "My payment failed and I cannot complete the purchase.",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 4,
+        "ticket": "Please explain the additional service charge on my bill.",
+        "category": "Billing",
+        "priority": "Medium"
+    },
+    {
+        "id": 5,
+        "ticket": "I want to update my billing address.",
+        "category": "Billing",
+        "priority": "Low"
+    },
+    {
+        "id": 6,
+        "ticket": "The application crashes every time I open it.",
+        "category": "Technical",
+        "priority": "High"
+    },
+    {
+        "id": 7,
+        "ticket": "The website takes a long time to load.",
+        "category": "Technical",
+        "priority": "Medium"
+    },
+    {
+        "id": 8,
+        "ticket": "I cannot upload documents because of an error.",
+        "category": "Technical",
+        "priority": "High"
+    },
+    {
+        "id": 9,
+        "ticket": "The dashboard alignment looks slightly incorrect.",
+        "category": "Technical",
+        "priority": "Low"
+    },
+    {
+        "id": 10,
+        "ticket": "The application displays an unexpected error while saving data.",
+        "category": "Technical",
+        "priority": "Medium"
+    },
+    {
+        "id": 11,
+        "ticket": "I cannot log in because my password is not working.",
+        "category": "Account",
+        "priority": "High"
+    },
+    {
+        "id": 12,
+        "ticket": "I want to change my registered email address.",
+        "category": "Account",
+        "priority": "Low"
+    },
+    {
+        "id": 13,
+        "ticket": "My account has been locked and I cannot access it.",
+        "category": "Account",
+        "priority": "High"
+    },
+    {
+        "id": 14,
+        "ticket": "How can I update my profile picture?",
+        "category": "Account",
+        "priority": "Low"
+    },
+    {
+        "id": 15,
+        "ticket": "I am unable to verify my account using the OTP.",
+        "category": "Account",
+        "priority": "Medium"
+    }
 ]

@@ -1,22 +1,74 @@
 [
-  {
-    "id": "R1",
-    "text": "Anita Rao is a Python developer with 4 years of experience in Python, Django, SQL and REST APIs."
-  },
-  {
-    "id": "R2",
-    "text": "Vikram Shah has 2 years of experience in data analysis using Excel, SQL and Power BI."
-  },
-  {
-    "id": "R3",
-    "text": "Meera Iyer is a cloud engineer with 6 years of experience in AWS, Docker, Kubernetes and Terraform."
-  },
-  {
-    "id": "R4",
-    "text": "Arjun Das is a fresher skilled in Java, HTML and CSS; no professional experience."
-  },
-  {
-    "id": "R5",
-    "text": "Fatima Khan has 8 years of experience in machine learning, Python, PyTorch and NLP."
-  }
+    {
+        "id": 1,
+        "paragraph": "Rahul Sharma is a Python developer with 3 years of experience in Python, Django, SQL and REST APIs.",
+        "expected": {
+            "name": "Rahul Sharma",
+            "skills": [
+                "Python",
+                "Django",
+                "SQL",
+                "REST APIs"
+            ],
+            "years_experience": 3
+        }
+    },
+    {
+        "id": 2,
+        "paragraph": "Priya Kumar is a Java developer with 2 years of experience in Java, Spring Boot, MySQL and Hibernate.",
+        "expected": {
+            "name": "Priya Kumar",
+            "skills": [
+                "Java",
+                "Spring Boot",
+                "MySQL",
+                "Hibernate"
+            ],
+            "years_experience": 2
+        }
+    },
+    {
+        "id": 3,
+        "paragraph": "Amit Verma is a data analyst with 4 years of experience in Python, Pandas, Excel, SQL and Power BI.",
+        "expected": {
+            "name": "Amit Verma",
+            "skills": [
+                "Python",
+                "Pandas",
+                "Excel",
+                "SQL",
+                "Power BI"
+            ],
+            "years_experience": 4
+        }
+    },
+    {
+        "id": 4,
+        "paragraph": "Sneha Reddy is a frontend developer with 1 year of experience in HTML, CSS, JavaScript and React.",
+        "expected": {
+            "name": "Sneha Reddy",
+            "skills": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "React"
+            ],
+            "years_experience": 1
+        }
+    },
+    {
+        "id": 5,
+        "paragraph": "Arjun Patel is a machine learning engineer with 5 years of experience in Python, TensorFlow, Scikit-learn, NLP and Deep Learning.",
+        "expected": {
+            "name": "Arjun Patel",
+            "skills": [
+                "Python",
+                "TensorFlow",
+                "Scikit-learn",
+                "NLP",
+                "Deep Learning"
+            ],
+            "years_experience": 5
+        }
+    }
 ]

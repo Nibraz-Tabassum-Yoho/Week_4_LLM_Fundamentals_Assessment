@@ -1,7 +1,16 @@
-Safeguards:
+Business Safeguards:
 
-1. Validate all model outputs against typed schemas and business rules.
-2. Use retrieval from approved, current sources and cite retrieved evidence.
-3. Escalate low-confidence, sensitive, financial or safety-critical cases to humans.
-4. Apply input validation, prompt-injection defenses and access controls.
-5. Log prompts, model/version, token usage and outcomes; monitor quality and drift.
+1. Human review:
+   Important or high-risk decisions must be reviewed by a human before execution.
+
+2. Input validation:
+   Validate user input and reject malformed or incomplete information.
+
+3. Hallucination prevention:
+   Provide trusted reference documents and instruct the model not to invent information.
+
+4. Output validation:
+   Validate generated JSON using Pydantic or appropriate data validation tools.
+
+5. Privacy and security:
+   Protect personal information, API credentials and confidential business data.

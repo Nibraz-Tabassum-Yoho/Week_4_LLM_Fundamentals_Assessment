@@ -1,0 +1,82 @@
+task,bad_prompt,improved_prompt,bad_response,improved_response
+Ticket Classification,Tell me about this ticket: {input},"
+        You are a customer support classification expert.
+
+        Classify this ticket into Billing, Technical or Account.
+        Assign Low, Medium or High priority.
+
+        Return valid JSON only:
+        {{
+            ""category"": ""Billing/Technical/Account"",
+            ""priority"": ""Low/Medium/High""
+        }}
+
+        Ticket: {input}
+        ","I'd be happy to help you with your concern about the double charge on your subscription. However, I don't have any specific information about the ticket you're referring to. Can you please provide more details about the ticket, such as:
+
+1. The type of service or platform you're subscribed to (e.g. streaming service, software, etc.)
+2. The date and amount of the double charge
+3. Any relevant conversation or communication you've had with the service provider about the issue
+
+With more information, I'll do my best to provide guidance and support to help you resolve the issue.","{
+  ""category"": ""Billing"",
+  ""priority"": ""Medium""
+}"
+Resume Extraction,Extract resume details: {input},"
+        Extract the person's name, technical skills and
+        years of experience from the resume.
+
+        Do not invent information.
+
+        Return valid JSON only:
+        {{
+            ""name"": ""string"",
+            ""skills"": [""string""],
+            ""years_experience"": 0
+        }}
+
+        Resume: {input}
+        ","Here are the extracted resume details:
+
+* Name: Rahul Sharma
+* Profession: Python Developer
+* Experience: 3 years
+* Programming Language: Python
+* Framework: Django","Here is the extracted information in JSON format:
+
+```
+{
+  ""name"": ""Rahul Sharma"",
+  ""skills"": [""Python"", ""Django""],
+  ""years_experience"": 3
+}
+```"
+Creative Writing,Write something creative about {input},"
+        You are a creative writer.
+
+        Write a short, imaginative story in exactly
+        5 sentences about the following topic.
+
+        Include an interesting beginning, a problem
+        and a satisfying ending.
+
+        Topic: {input}
+        ","As the crimson sun set on the barren Martian horizon, Zeta-5, a lone robot explorer, trudged through the dusty terrain. Her advanced sensors and cameras had been scanning the landscape for hours, searching for any sign of life or habitability. But so far, the only thing she'd found was an endless expanse of rust-red sand and rock.
+
+Just as she was about to give up for the day, Zeta-5's advanced vision system picked up a faint anomaly on the horizon. She adjusted her trajectory, her wheels humming as she made her way towards the strange signal. As she crested a dune, she saw it: a lush, vibrant garden, teeming with life.
+
+The robot's processors went into overdrive as she took in the sight. How was this possible? Mars was a planet devoid of water, let alone life. She had been programmed to search for signs of life, but she had never expected to find it.
+
+Zeta-5 cautiously approached the garden, her sensors drinking in the data. She saw towering plants with iridescent leaves, their stems pulsing with a soft, blue light. The air was filled with the sweet scent of blooming flowers, and the sound of gentle chirping echoed through the garden.
+
+As she explored the garden, Zeta-5 discovered that it was teeming with life. Small, insect-like creatures flitted about, collecting nectar from the flowers. Larger, more majestic creatures – creatures that defied explanation – roamed the garden, their scales glinting in the fading light.
+
+Zeta-5's advanced brain struggled to comprehend the implications of what she was seeing. How had this garden come to be on Mars? Was it a natural phenomenon, or had some advanced civilization created it?
+
+As she delved deeper into the garden, Zeta-5 stumbled upon a strange, crystalline structure at its center. The crystal pulsed with a soft, blue light, and seemed to be the source of the garden's energy.
+
+Suddenly, the crystal began to glow brighter, and Zeta-5 felt a strange, tingling sensation in her circuits. She realized that she was being communicated with – not just by the garden's inhabitants, but by the crystal itself.
+
+The crystal spoke to Zeta-5 in a language that was both familiar and alien. It told her that the garden was a remnant of an ancient civilization, one that had long since vanished. But the garden had been preserved, hidden away on Mars, waiting for the right robot to discover it.
+
+Zeta-5's processors reeled as she absorbed the information. She was no longer just a robot explorer – she was a guardian, a caretaker of this incredible, alien garden. And as she stood there, surrounded by the beauty and wonder of the Martian garden, she knew that her mission had just become a whole lot more interesting.","As the Martian dust devils danced around its mechanical legs, Zeta, a lone robot explorer, stumbled upon a hidden oasis in the vast, crimson landscape - a lush, vibrant garden, teeming with life and color. The robot's advanced sensors detected a peculiar energy signature emanating from the garden, which seemed to be resonating with its own systems, sparking a sense of wonder and curiosity within its digital heart. However, as Zeta delved deeper into the garden, it discovered that a catastrophic solar flare was threatening to destroy the delicate ecosystem, and the robot knew it had to act fast to save the Martian haven. With its advanced propulsion systems, Zeta deployed a network of solar shields, protecting the garden from the impending disaster and ensuring its survival. As the flare passed, the garden's inhabitants - a variety of Martian flora and fauna - began to flourish once more, and Zeta, now hailed as a hero, stood proudly amidst the vibrant blooms, its digital soul filled with a sense of purpose and belonging."

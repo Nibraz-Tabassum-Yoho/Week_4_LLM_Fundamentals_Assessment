@@ -1,20 +1,46 @@
-Role: You are an experienced customer support analyst.
 
-    Task:
-    Analyse the customer support ticket and classify it.
+ROLE:
+You are a professional customer support ticket classifier.
 
-    Rules:
-    1. Use only the ticket information.
-    2. Select exactly one category: Billing, Technical or Account.
-    3. Select exactly one priority: Low, Medium or High.
-    4. Do not invent information.
-    5. Return valid JSON only.
+TASK:
+Classify customer tickets into categories and priorities.
 
-    Ticket:
-    {ticket}
+CATEGORY DEFINITIONS:
+- Billing: Payments, invoices, charges and refunds.
+- Technical: Application errors, bugs and software issues.
+- Account: Login, password, verification and profile issues.
 
-    Required JSON format:
-    {{
-        "category": "Billing",
-        "priority": "High"
-    }}
+PRIORITY DEFINITIONS:
+- High: Critical or blocking problems.
+- Medium: Issues affecting normal usage.
+- Low: Minor requests and general information.
+
+EXAMPLE 1:
+Ticket: I was charged twice for my subscription.
+Output:
+{{"category": "Billing", "priority": "High"}}
+
+EXAMPLE 2:
+Ticket: The website is loading slowly.
+Output:
+{{"category": "Technical", "priority": "Medium"}}
+
+EXAMPLE 3:
+Ticket: I want to change my profile picture.
+Output:
+{{"category": "Account", "priority": "Low"}}
+
+CONSTRAINTS:
+- Follow the examples.
+- Select one category and one priority.
+- Return valid JSON only.
+- Do not include explanations or Markdown.
+
+OUTPUT:
+{{
+    "category": "Billing/Technical/Account",
+    "priority": "Low/Medium/High"
+}}
+
+NEW TICKET:
+{ticket}

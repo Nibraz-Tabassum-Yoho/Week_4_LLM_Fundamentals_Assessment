@@ -1,5 +1,16 @@
-Classify this customer support ticket.
 
-Ticket: {ticket}
+Classify the following customer support ticket.
 
-Return the category and priority.
+Identify its category and priority.
+
+Category: Billing, Technical, Account
+Priority: Low, Medium, High
+
+Ticket:
+{ticket}
+
+Return the result in JSON format:
+{{
+    "category": "category",
+    "priority": "priority"
+}}

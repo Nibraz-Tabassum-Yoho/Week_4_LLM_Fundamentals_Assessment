@@ -1,0 +1,4 @@
+prompt_version,correct_predictions,total_tickets,mean,accuracy_percentage
+V1 Basic,2,15,0.13333333333333333,13.33
+V2 Structured,6,15,0.4,40.0
+V3 Few-Shot,9,15,0.6,60.0

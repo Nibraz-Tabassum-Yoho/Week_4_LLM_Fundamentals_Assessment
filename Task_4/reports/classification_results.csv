@@ -1,0 +1,46 @@
+ticket_id,prompt_version,ticket,expected_category,predicted_category,expected_priority,predicted_priority,correct
+1,V1 Basic,I was charged twice for my monthly subscription.,Billing,Billing,High,Low,False
+2,V1 Basic,I need a copy of my previous invoice.,Billing,Invalid,Low,Invalid,False
+3,V1 Basic,My payment failed and I cannot complete the purchase.,Billing,Billing,High,Low,False
+4,V1 Basic,Please explain the additional service charge on my bill.,Billing,Billing,Medium,Low,False
+5,V1 Basic,I want to update my billing address.,Billing,Billing,Low,Low,True
+6,V1 Basic,The application crashes every time I open it.,Technical,Technical,High,Low,False
+7,V1 Basic,The website takes a long time to load.,Technical,Technical,Medium,Low,False
+8,V1 Basic,I cannot upload documents because of an error.,Technical,Invalid,High,Invalid,False
+9,V1 Basic,The dashboard alignment looks slightly incorrect.,Technical,Invalid,Low,Invalid,False
+10,V1 Basic,The application displays an unexpected error while saving data.,Technical,Technical,Medium,Medium,True
+11,V1 Basic,I cannot log in because my password is not working.,Account,Billing,High,Low,False
+12,V1 Basic,I want to change my registered email address.,Account,Billing,Low,Low,False
+13,V1 Basic,My account has been locked and I cannot access it.,Account,Invalid,High,Invalid,False
+14,V1 Basic,How can I update my profile picture?,Account,Invalid,Low,Invalid,False
+15,V1 Basic,I am unable to verify my account using the OTP.,Account,Invalid,Medium,Invalid,False
+1,V2 Structured,I was charged twice for my monthly subscription.,Billing,Billing,High,Medium,False
+2,V2 Structured,I need a copy of my previous invoice.,Billing,Account,Low,Low,False
+3,V2 Structured,My payment failed and I cannot complete the purchase.,Billing,Billing,High,Medium,False
+4,V2 Structured,Please explain the additional service charge on my bill.,Billing,Account,Medium,Low,False
+5,V2 Structured,I want to update my billing address.,Billing,Account,Low,Medium,False
+6,V2 Structured,The application crashes every time I open it.,Technical,Technical,High,High,True
+7,V2 Structured,The website takes a long time to load.,Technical,Technical,Medium,Medium,True
+8,V2 Structured,I cannot upload documents because of an error.,Technical,Technical,High,Medium,False
+9,V2 Structured,The dashboard alignment looks slightly incorrect.,Technical,Technical,Low,Medium,False
+10,V2 Structured,The application displays an unexpected error while saving data.,Technical,Technical,Medium,Medium,True
+11,V2 Structured,I cannot log in because my password is not working.,Account,Account,High,Medium,False
+12,V2 Structured,I want to change my registered email address.,Account,Account,Low,Medium,False
+13,V2 Structured,My account has been locked and I cannot access it.,Account,Account,High,High,True
+14,V2 Structured,How can I update my profile picture?,Account,Account,Low,Low,True
+15,V2 Structured,I am unable to verify my account using the OTP.,Account,Account,Medium,Medium,True
+1,V3 Few-Shot,I was charged twice for my monthly subscription.,Billing,Billing,High,High,True
+2,V3 Few-Shot,I need a copy of my previous invoice.,Billing,Billing,Low,Low,True
+3,V3 Few-Shot,My payment failed and I cannot complete the purchase.,Billing,Billing,High,High,True
+4,V3 Few-Shot,Please explain the additional service charge on my bill.,Billing,Billing,Medium,Low,False
+5,V3 Few-Shot,I want to update my billing address.,Billing,Billing,Low,Medium,False
+6,V3 Few-Shot,The application crashes every time I open it.,Technical,Technical,High,High,True
+7,V3 Few-Shot,The website takes a long time to load.,Technical,Technical,Medium,Medium,True
+8,V3 Few-Shot,I cannot upload documents because of an error.,Technical,Technical,High,Medium,False
+9,V3 Few-Shot,The dashboard alignment looks slightly incorrect.,Technical,Technical,Low,Medium,False
+10,V3 Few-Shot,The application displays an unexpected error while saving data.,Technical,Technical,Medium,High,False
+11,V3 Few-Shot,I cannot log in because my password is not working.,Account,Account,High,High,True
+12,V3 Few-Shot,I want to change my registered email address.,Account,Account,Low,Low,True
+13,V3 Few-Shot,My account has been locked and I cannot access it.,Account,Account,High,High,True
+14,V3 Few-Shot,How can I update my profile picture?,Account,Account,Low,Low,True
+15,V3 Few-Shot,I am unable to verify my account using the OTP.,Account,Account,Medium,High,False

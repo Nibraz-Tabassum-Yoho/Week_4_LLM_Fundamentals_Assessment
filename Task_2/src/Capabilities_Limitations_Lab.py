@@ -144,7 +144,7 @@ def run():
 
     print("Prompt:", arithmetic_prompt)
     print("Model result:", arithmetic["text"])
-    print("Manually verified answer: Rs. 152.10")
+    print("Manually verified answer: Rs. 153.90")
 
     # # 6. Logic test
     print("\n\n========== LOGIC TEST ==========")

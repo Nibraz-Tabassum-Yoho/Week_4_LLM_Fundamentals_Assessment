@@ -1,0 +1,11 @@
+problem_id,method,question,expected_answer,predicted_answer,correct
+1,Without CoT,A shop has 20 apples. It sells 7 apples and buys 5 more. How many apples does it have?,18,18,True
+1,With CoT,A shop has 20 apples. It sells 7 apples and buys 5 more. How many apples does it have?,18,18,True
+2,Without CoT,A car travels 60 km per hour for 3 hours. What distance does it cover?,180,180,True
+2,With CoT,A car travels 60 km per hour for 3 hours. What distance does it cover?,180,180,True
+3,Without CoT,A student has 100 marks and scores 80% of the total. How many marks did the student score?,80,80,True
+3,With CoT,A student has 100 marks and scores 80% of the total. How many marks did the student score?,80,80,True
+4,Without CoT,"There are 5 boxes with 12 chocolates each. If 10 chocolates are eaten, how many remain?",50,60,False
+4,With CoT,"There are 5 boxes with 12 chocolates each. If 10 chocolates are eaten, how many remain?",50,50,True
+5,Without CoT,A person buys 3 pens for 15 rupees each and pays 100 rupees. How much change does the person receive?,55,55,True
+5,With CoT,A person buys 3 pens for 15 rupees each and pays 100 rupees. How much change does the person receive?,55,55,True

@@ -1,6 +1,66 @@
-resume_id,status,extracted_data,error,duration,prompt_tokens,response_tokens
-1,Valid,"{""name"": ""Asha Kumar"", ""email"": ""asha@example.com"", ""years_experience"": 3, ""skills"": [""Python"", ""SQL"", ""Machine Learning""]}",,40.02,115,76
-2,Valid,"{""name"": ""Rahul Sharma"", ""email"": ""rahul@example.com"", ""years_experience"": 5, ""skills"": [""Java"", ""Spring Boot"", ""REST APIs""]}",,37.46,116,93
-3,Valid,"{""name"": ""Priya Rao"", ""email"": ""priya@example.com"", ""years_experience"": 2, ""skills"": [""HTML"", ""CSS"", ""JavaScript""]}",,32.25,114,82
-4,Valid,"{""name"": ""Imran Khan"", ""email"": ""imran@example.com"", ""years_experience"": 7, ""skills"": [""Python"", ""Django"", ""PostgreSQL"", ""Docker""]}",,33.45,116,82
-5,Valid,"{""name"": ""Neha Patel"", ""email"": ""neha@example.com"", ""years_experience"": 1, ""skills"": [""Excel"", ""Power BI"", ""Data Analysis""]}",,34.0,116,85
+resume_id,method,response,extracted_data,invalid,error
+1,Plain,"Here is the extracted information in JSON format:
+
+```
+{
+  ""name"": ""Rahul Sharma"",
+  ""skills"": [""Python"", ""Django"", ""SQL"", ""REST APIs""],
+  ""years_experience"": 3
+}
+```
+
+Note: I added ""Python"" to the skills list as it is mentioned in the resume, although it's not explicitly listed as a separate skill. If you want to exclude it, you can modify the skills list accordingly.","{'name': 'Rahul Sharma', 'skills': ['Python', 'Django', 'SQL', 'REST APIs'], 'years_experience': 3}",False,
+1,JSON Mode,"{
+
+  ""name"": ""Rahul Sharma"",
+  ""skills"": [""Python"", ""Django"", ""SQL"", ""REST APIs""],
+  ""years_experience"": 3
+}","{'name': 'Rahul Sharma', 'skills': ['Python', 'Django', 'SQL', 'REST APIs'], 'years_experience': 3}",False,
+2,Plain,"Here is the extracted information in JSON format:
+
+```
+{
+  ""name"": ""Priya Kumar"",
+  ""skills"": [""Java"", ""Spring Boot"", ""MySQL"", ""Hibernate""],
+  ""years_experience"": 2
+}
+```
+
+Note: I added ""Java"" to the skills list as it was mentioned in the resume, although it's not explicitly listed as a separate skill. If you want to exclude it, you can modify the skills list accordingly.","{'name': 'Priya Kumar', 'skills': ['Java', 'Spring Boot', 'MySQL', 'Hibernate'], 'years_experience': 2}",False,
+2,JSON Mode,"{ ""name"": ""Priya Kumar"", ""skills"": [""Java"", ""Spring Boot"", ""MySQL"", ""Hibernate""], ""years_experience"": 2 }","{'name': 'Priya Kumar', 'skills': ['Java', 'Spring Boot', 'MySQL', 'Hibernate'], 'years_experience': 2}",False,
+3,Plain,"Here is the extracted information in JSON format:
+
+{
+    ""name"": ""Amit Verma"",
+    ""skills"": [""Python"", ""Pandas"", ""Excel"", ""SQL"", ""Power BI""],
+    ""years_experience"": 4
+}","{'name': 'Amit Verma', 'skills': ['Python', 'Pandas', 'Excel', 'SQL', 'Power BI'], 'years_experience': 4}",False,
+3,JSON Mode,"{
+
+  ""name"": ""Amit Verma"",
+  ""skills"": [""Python"", ""Pandas"", ""Excel"", ""SQL"", ""Power BI""],
+  ""years_experience"": 4
+}","{'name': 'Amit Verma', 'skills': ['Python', 'Pandas', 'Excel', 'SQL', 'Power BI'], 'years_experience': 4}",False,
+4,Plain,"Here is the extracted information in JSON format:
+
+{
+    ""name"": ""Sneha Reddy"",
+    ""skills"": [""HTML"", ""CSS"", ""JavaScript"", ""React""],
+    ""years_experience"": 1
+}","{'name': 'Sneha Reddy', 'skills': ['HTML', 'CSS', 'JavaScript', 'React'], 'years_experience': 1}",False,
+4,JSON Mode,"{ ""name"": ""Sneha Reddy"", ""skills"": [""HTML"", ""CSS"", ""JavaScript"", ""React""], ""years_experience"": 1 }","{'name': 'Sneha Reddy', 'skills': ['HTML', 'CSS', 'JavaScript', 'React'], 'years_experience': 1}",False,
+5,Plain,"Here is the extracted information in JSON format:
+
+```
+{
+  ""name"": ""Arjun Patel"",
+  ""skills"": [""Python"", ""TensorFlow"", ""Scikit-learn"", ""NLP"", ""Deep Learning""],
+  ""years_experience"": 5
+}
+```","{'name': 'Arjun Patel', 'skills': ['Python', 'TensorFlow', 'Scikit-learn', 'NLP', 'Deep Learning'], 'years_experience': 5}",False,
+5,JSON Mode,"{
+
+  ""name"": ""Arjun Patel"",
+  ""skills"": [""Python"", ""TensorFlow"", ""Scikit-learn"", ""NLP"", ""Deep Learning""],
+  ""years_experience"": 5
+}","{'name': 'Arjun Patel', 'skills': ['Python', 'TensorFlow', 'Scikit-learn', 'NLP', 'Deep Learning'], 'years_experience': 5}",False,
