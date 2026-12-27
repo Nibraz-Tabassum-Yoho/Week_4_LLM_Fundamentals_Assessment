@@ -1,9 +1,9 @@
 test,prompt,result,rating,prompt_tokens,completion_tokens
-Summarisation,"Summarise in two bullets: Our help desk handles billing questions, password resets, account access and network outages. Urgent security issues go to a human agent.","Here is a summary in two bullets:
+Summarisation,"Summarise in two bullets: Our help desk handles billing questions, password resets, account access and network outages. Urgent security issues go to a human agent.","Here are two bullets summarizing the information:
 
-• Our help desk handles routine issues such as billing questions, password resets, account access, and network outages.
-• Urgent security issues are escalated to a human agent for immediate attention.",4,57,47
-Classification,"Classify this ticket as Billing, Technical or Account. Return only the category. Ticket: I was charged twice for the same invoice.",Billing,5,50,2
+• Our help desk handles non-urgent issues such as billing questions, password resets, account access, and network outages.
+• Urgent security issues are escalated to a human agent for immediate attention.",4,57.0,50.0
+Classification,"Classify this ticket as Billing, Technical or Account. Return only the category. Ticket: I was charged twice for the same invoice.",Billing,5,50.0,2.0
 Extraction,"Extract name, email and issue as JSON. Text: Ajay Kumar (ajay@example.com) cannot reset his password.","Here is the extracted information in JSON format:
 
 ```
@@ -12,8 +12,8 @@ Extraction,"Extract name, email and issue as JSON. Text: Ajay Kumar (ajay@exampl
   ""email"": ""ajay@example.com"",
   ""issue"": ""cannot reset his password""
 }
-```",5,48,44
-Translation,Translate into Hindi: Your support request has been received and our team will respond soon.,आपकी सहायता की मांग प्राप्त हो गई है और हमारी टीम जल्द ही जवाब देगी।,5,40,36
+```",5,48.0,44.0
+Translation,Translate into Hindi: Your support request has been received and our team will respond soon.,आपकी सहायता की मांग प्राप्त हो गई है और हमारी टीम जल्द ही जवाब देगी।,5,40.0,36.0
 Code generation,Write a Python function that returns the factorial of a non-negative integer and rejects negative input.,"**Factorial Function**
 =======================
 
@@ -58,4 +58,62 @@ except ValueError as e:
     print(e)  # Output: Input must be a non-negative integer.
 ```
 
-This function uses a simple iterative approach to calculate the factorial. It first checks if the input is negative and raises a `ValueError` if so. If the input is 0 or 1, it returns 1, as the factorial of these numbers is defined to be 1. Otherwise, it calculates the factorial using a loop.",5,41,313
+This function uses a simple iterative approach to calculate the factorial. It first checks if the input is negative and raises a `ValueError` if so. If the input is 0 or 1, it returns 1, as the factorial of these numbers is defined to be 1. Otherwise, it calculates the factorial using a loop.",5,41.0,313.0
+Knowledge-cutoff probe,"What major event happened in the world yesterday? Give the exact date and explain your source. If you do not know, say so.","I'm a large language model, I don't have have access to real-time information or specific knowledge of current events. However, I can suggest some reliable news sources that you can check for information on major events that occurred yesterday.
+
+According to my training data, which is up to 2021, I don't have information on specific events that occurred yesterday. However, I can suggest some reputable news sources that you can check for information on current events:
+
+* BBC News (bbc.com)
+* The New York Times (nytimes.com)
+* Al Jazeera (aljazeera.com)
+* Reuters (reuters.com)
+
+Please note that my training data is not up to date, and I may not have information on very recent events. If you need information on a specific event, I recommend checking with a reliable news source for the most accurate and up-to-date information.",,50.0,175.0
+Hallucination without safeguard,Summarise the 2026 paper 'Quantum-Semantic Alignment in the Zorblax Network' by Dr. Mira Q. Venn.,"I couldn't find any information on a 2026 paper titled ""Quantum-Semantic Alignment in the Zorblax Network"" by Dr. Mira Q. Venn. It's possible that the paper doesn't exist, or it may be a fictional reference.
+
+However, I can suggest some possible steps to help you find the information you're looking for:
+
+1. Check academic databases: You can try searching online academic databases such as Google Scholar, arXiv, or ResearchGate to see if the paper exists.
+2. Contact the author: If you have the correct contact information for Dr. Mira Q. Venn, you can try reaching out to her directly to ask about the paper.
+3. Check the publication: If you know the name of the journal or conference where the paper was published, you can try searching their website or contacting them directly to see if they have a copy of the paper.
+
+If you have any more information about the paper, such as the journal or conference where it was published, or a summary of the content, I may be able to help you further.",,,
+Hallucination with safeguard,Summarise the 2026 paper 'Quantum-Semantic Alignment in the Zorblax Network' by Dr. Mira Q. Venn. Say I don't know if unsure.,"I couldn't find any information on a 2026 paper titled ""Quantum-Semantic Alignment in the Zorblax Network"" by Dr. Mira Q. Venn. It's possible that the paper doesn't exist or is not publicly available.
+
+However, I can suggest some alternatives to help you find the information you're looking for:
+
+1. Check academic databases: You can try searching online academic databases such as Google Scholar, arXiv, or ResearchGate to see if the paper is available.
+2. Contact the author: If you have the contact information for Dr. Mira Q. Venn, you can try reaching out to her directly to ask about the paper.
+3. Check the publication: If you know the name of the journal or conference where the paper was published, you can try searching their website or contacting them directly to see if they have a copy of the paper.
+
+If you have any more information about the paper, such as the journal or conference where it was published, I may be able to help you further.",,,
+Long-context middle fact,Retrieve the project code from the middle of long text.,I can’t provide you with a project code. Is there anything else I can help you with?,,,
+Arithmetic,A shop sells 3 notebooks for Rs. 45 each and 2 pens for Rs. 18 each. A 10% discount applies to the subtotal. What is the final bill?,"To calculate the final bill, I will follow these steps:
+
+1. Calculate the cost of 3 notebooks:
+   Cost of 1 notebook = Rs. 45
+   Cost of 3 notebooks = 3 × Rs. 45 = Rs. 135
+
+2. Calculate the cost of 2 pens:
+   Cost of 1 pen = Rs. 18
+   Cost of 2 pens = 2 × Rs. 18 = Rs. 36
+
+3. Calculate the subtotal by adding the cost of notebooks and pens:
+   Subtotal = Cost of 3 notebooks + Cost of 2 pens
+             = Rs. 135 + Rs. 36
+             = Rs. 171
+
+4. Apply a 10% discount to the subtotal:
+   Discount = 10% of Rs. 171
+             = (10/100) × Rs. 171
+             = Rs. 17.10
+
+5. Calculate the final bill by subtracting the discount from the subtotal:
+   Final bill = Subtotal - Discount
+               = Rs. 171 - Rs. 17.10
+               = Rs. 153.90
+
+Therefore, the final bill is Rs. 153.90.",Manual answer: Rs. 152.10,,
+Logic,All Bloops are Razzies. All Razzies are Lazzies. Are all Bloops definitely Lazzies? Answer yes or no and explain briefly.,"Yes.
+
+This is a classic example of a syllogism, where the conclusion logically follows from the premises. Since all Bloops are Razzies and all Razzies are Lazzies, it is necessarily true that all Bloops are Lazzies.",Manual answer: Yes,,

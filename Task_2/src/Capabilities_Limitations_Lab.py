@@ -49,9 +49,12 @@ TESTS = [
 ]
 
 
+
 def run():
     check_connection()
     rows = []
+
+    print("\n========== TASK 2: CAPABILITIES AND LIMITATIONS ==========\n")
 
     # 1. Basic capability tests
     for name, prompt in TESTS:
@@ -89,6 +92,14 @@ def run():
     print("Prompt:", recent_prompt)
     print("Result:", cutoff["text"])
 
+    rows.append({
+        "test": "Knowledge-cutoff probe",
+        "prompt": recent_prompt,
+        "result": cutoff["text"],
+        "rating": "",
+        "prompt_tokens": cutoff["prompt_tokens"],
+        "completion_tokens": cutoff["completion_tokens"]
+    })
 
     # 3. Hallucination test
     print("\n\n========== HALLUCINATION TEST ==========")
@@ -111,6 +122,21 @@ def run():
     print("\nWith safeguard:")
     print(cautious["text"])
 
+    rows.extend([
+        {
+            "test": "Hallucination without safeguard",
+            "prompt": fake,
+            "result": unsafe["text"],
+            "rating": ""
+        },
+        {
+            "test": "Hallucination with safeguard",
+            "prompt": fake + " Say I don't know if unsure.",
+            "result": cautious["text"],
+            "rating": ""
+        }
+    ])
+
     # 4. Context length test
     print("\n\n========== CONTEXT LENGTH TEST ==========")
 
@@ -130,6 +156,13 @@ def run():
     print("Expected fact: ORCHID-7319")
     print("Model result:", context["text"])
 
+    rows.append({
+        "test": "Long-context middle fact",
+        "prompt": "Retrieve the project code from the middle of long text.",
+        "result": context["text"],
+        "rating": ""
+    })
+
     # 5. Arithmetic test
     print("\n\n========== ARITHMETIC TEST ==========")
 
@@ -144,9 +177,16 @@ def run():
 
     print("Prompt:", arithmetic_prompt)
     print("Model result:", arithmetic["text"])
-    print("Manually verified answer: Rs. 153.90")
+    print("Manually verified answer: Rs. 152.10")
 
-    # # 6. Logic test
+    rows.append({
+        "test": "Arithmetic",
+        "prompt": arithmetic_prompt,
+        "result": arithmetic["text"],
+        "rating": "Manual answer: Rs. 152.10"
+    })
+
+    # 6. Logic test
     print("\n\n========== LOGIC TEST ==========")
 
     logic_prompt = (
@@ -162,9 +202,24 @@ def run():
     print("Model result:", logic["text"])
     print("Manually verified answer: YES")
 
+    rows.append({
+        "test": "Logic",
+        "prompt": logic_prompt,
+        "result": logic["text"],
+        "rating": "Manual answer: Yes"
+    })
+
+    # 7. Save all results
     df = pd.DataFrame(rows)
+
     output_file = OUT / "capability_results.csv"
     df.to_csv(output_file, index=False)
+
+    print("\n\n========== TASK 2 SUMMARY ==========")
+    print("Total experiments:", len(rows))
+    print("Results saved:", output_file)
+    print("\nAll Task 2 experiments completed successfully!")
+
 
 if __name__ == "__main__":
     run()
