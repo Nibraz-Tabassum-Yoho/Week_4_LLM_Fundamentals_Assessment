@@ -177,13 +177,13 @@ def run():
 
     print("Prompt:", arithmetic_prompt)
     print("Model result:", arithmetic["text"])
-    print("Manually verified answer: Rs. 152.10")
+    print("Manually verified answer: Rs. 153.90")
 
     rows.append({
         "test": "Arithmetic",
         "prompt": arithmetic_prompt,
         "result": arithmetic["text"],
-        "rating": "Manual answer: Rs. 152.10"
+        "rating": "Manual answer: Rs. 153.90"
     })
 
     # 6. Logic test
@@ -215,10 +215,6 @@ def run():
     output_file = OUT / "capability_results.csv"
     df.to_csv(output_file, index=False)
 
-    print("\n\n========== TASK 2 SUMMARY ==========")
-    print("Total experiments:", len(rows))
-    print("Results saved:", output_file)
-    print("\nAll Task 2 experiments completed successfully!")
 
 
 if __name__ == "__main__":

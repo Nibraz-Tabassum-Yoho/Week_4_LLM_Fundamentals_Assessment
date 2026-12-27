@@ -113,7 +113,7 @@ Arithmetic,A shop sells 3 notebooks for Rs. 45 each and 2 pens for Rs. 18 each. 
                = Rs. 171 - Rs. 17.10
                = Rs. 153.90
 
-Therefore, the final bill is Rs. 153.90.",Manual answer: Rs. 152.10,,
+Therefore, the final bill is Rs. 153.90.",Manual answer: Rs. 153.90,,
 Logic,All Bloops are Razzies. All Razzies are Lazzies. Are all Bloops definitely Lazzies? Answer yes or no and explain briefly.,"Yes.
 
 This is a classic example of a syllogism, where the conclusion logically follows from the premises. Since all Bloops are Razzies and all Razzies are Lazzies, it is necessarily true that all Bloops are Lazzies.",Manual answer: Yes,,
